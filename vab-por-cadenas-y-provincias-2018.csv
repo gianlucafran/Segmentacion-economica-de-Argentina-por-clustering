@@ -1,0 +1,1651 @@
+Categoría_id;Categoría_desc;Cadenas_id;Cadenas_desc;indicador;unidad;alcance_id;alcance_nombre;año;valor
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;200;Argentina;2018;93.772.821
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;200;Argentina;2018;3.960.811
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;200;Argentina;2018;32.272.998
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;200;Argentina;2018;70.423.349
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;200;Argentina;2018;45.303.180
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;200;Argentina;2018;123.085.895
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;200;Argentina;2018;20.046.657
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;200;Argentina;2018;79.329.015
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;200;Argentina;2018;133.805.400
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;200;Argentina;2018;7.189.964
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;200;Argentina;2018;5.380.087
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;200;Argentina;2018;123.884.095
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;200;Argentina;2018;23.011.480
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;200;Argentina;2018;13.493.840
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;200;Argentina;2018;57.099.267
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;200;Argentina;2018;279.791.409
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;200;Argentina;2018;37.300.482
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;200;Argentina;2018;302.126
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;200;Argentina;2018;6.434.238
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;200;Argentina;2018;68.297.272
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;200;Argentina;2018;16.003.554
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;200;Argentina;2018;1.038.566
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;200;Argentina;2018;64.585.744
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;200;Argentina;2018;46.213.805
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;200;Argentina;2018;6.214.836
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;200;Argentina;2018;31.820.108
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;200;Argentina;2018;8.598.817
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;200;Argentina;2018;21.151.764
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;200;Argentina;2018;9.326.970
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;200;Argentina;2018;1.426.751
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;200;Argentina;2018;577.153.339
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;200;Argentina;2018;62.703.489
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;200;Argentina;2018;112.550.808
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;200;Argentina;2018;34.780.378
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;200;Argentina;2018;283.673.618
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;200;Argentina;2018;729.518.440
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;200;Argentina;2018;60.974.631
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;200;Argentina;2018;29.527.097
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;200;Argentina;2018;142.359.828
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;200;Argentina;2018;89.114.458
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;200;Argentina;2018;29.155.985
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;200;Argentina;2018;34.463.944
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;200;Argentina;2018;98.251.817
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;200;Argentina;2018;20.801.098
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;200;Argentina;2018;21.315.174
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;200;Argentina;2018;8.663.001
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;200;Argentina;2018;204.902.175
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;200;Argentina;2018;16.575.956
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;200;Argentina;2018;164.700.907
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;200;Argentina;2018;38.109.144
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;200;Argentina;2018;23.119.502
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;200;Argentina;2018;20.067.285
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;200;Argentina;2018;284.845.140
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;200;Argentina;2018;1.977.157.812
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;200;Argentina;2018;164.460.735
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;200;Argentina;2018;30.456.734
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;200;Argentina;2018;138.894.945
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;200;Argentina;2018;275.610.420
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;200;Argentina;2018;332.080.438
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;200;Argentina;2018;404.427.519
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;200;Argentina;2018;732.960.096
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;200;Argentina;2018;773.743.829
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;200;Argentina;2018;516.945.400
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;200;Argentina;2018;9.864.630.442
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;200;Argentina;2018;1.574.191.718
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;200;Argentina;2018;11.438.822.160
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;34.360.233
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;1.401.215
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;5.808.554
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;20.899.646
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;17.724.027
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;50.256.876
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;33.296
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;21.636.915
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;54.758.897
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;413.370
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;445.842
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;39.048.722
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;1.262.769
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;70.351
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;369.052
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;45.746.826
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;17.722.698
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;1.910
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;704.736
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;31.745.560
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;4.822.504
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;180.366
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;621.830
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;136.842
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;277.583
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;17.258.775
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;1.653.123
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;1.028.093
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;238.303
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;548.533
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;64.129.096
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;44.083.973
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;19.184.448
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;143.416.387
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;202.549.092
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;23.284.277
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;16.883.335
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;54.242.254
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;54.197.810
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;7.727.101
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;5.525.432
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;61.129.467
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;11.038.558
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;12.785.684
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;3.312.208
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;63.698.445
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;7.600.983
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;86.511.625
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;21.396.282
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;15.813.818
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;3.228.851
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;69.195.754
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;656.762.193
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;38.637.231
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;5.463.348
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;19.544.431
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;75.377.299
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;96.713.783
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;133.627.147
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;194.690.321
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;302.231.192
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;93.985.467
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;2.979.144.737
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;475.410.103
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;06;BUENOS AIRES;2018;3.454.554.840
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;34.496.838
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;0
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;2.548.459
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;834.503
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;238.874
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;304.531
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;8.064
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;699.988
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;13.587.708
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;63.317
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;72.436
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;5.041.398
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;0
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;14.891
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;72.139
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;596.337
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;75.538
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;0
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;0
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;222.167
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;685.905
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;64.607
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;148.069
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;32.973
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;456.544
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;4.134.151
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;107.766
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;192.131
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;16.253
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;14.963
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;34.935.348
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;11.034.084
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;6.944.814
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;28.399.086
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;175.058.162
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;28.762.840
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;3.560.304
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;19.909.922
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;5.249.029
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;3.293.133
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;413.090
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;11.482.483
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;5.453.556
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;2.003.041
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;3.132.797
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;53.390.535
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;1.742.809
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;18.813.372
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;10.207.661
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;1.952.705
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;4.843.579
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;112.685.427
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;380.393.699
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;88.358.564
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;19.783.198
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;95.708.399
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;102.596.077
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;118.100.736
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;116.164.803
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;262.205.130
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;145.858.499
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;246.678.589
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;2.183.846.020
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;348.496.818
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;02;CAPITAL FEDERAL;2018;2.532.342.838
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.490.448
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;10;CATAMARCA;2018;28.234
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;91
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;10;CATAMARCA;2018;43.798
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;10;CATAMARCA;2018;278.025
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;10;CATAMARCA;2018;656.806
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;256
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;238.135
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;756.458
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;10;CATAMARCA;2018;87.008
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;10;CATAMARCA;2018;34.505
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;10;CATAMARCA;2018;105.629
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;10;CATAMARCA;2018;456.891
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;10;CATAMARCA;2018;19.475
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;10;CATAMARCA;2018;38.316
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;455.746
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;10;CATAMARCA;2018;2.397
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;10;CATAMARCA;2018;8.206
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;10;CATAMARCA;2018;44.686
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;19.632
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;709
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;10;CATAMARCA;2018;519.095
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.046
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;10;CATAMARCA;2018;371.818
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;10;CATAMARCA;2018;6.124
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;10;CATAMARCA;2018;227.441
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;10;CATAMARCA;2018;6.098
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.772.496
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;10;CATAMARCA;2018;2.177
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;5.158.842
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.528.044
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;10;CATAMARCA;2018;924.801
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;10;CATAMARCA;2018;3.737.199
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;10;CATAMARCA;2018;75.513
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;10;CATAMARCA;2018;128.579
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;10;CATAMARCA;2018;81.955
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;10;CATAMARCA;2018;321.089
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;10;CATAMARCA;2018;155.234
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;10;CATAMARCA;2018;356.746
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;10;CATAMARCA;2018;26.403
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;10;CATAMARCA;2018;814.544
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;10;CATAMARCA;2018;9.301.124
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;10;CATAMARCA;2018;197.195
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;10;CATAMARCA;2018;0
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;10;CATAMARCA;2018;25.155
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.056.725
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.116.842
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.381.764
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;10;CATAMARCA;2018;4.178.422
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;10;CATAMARCA;2018;5.531.487
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;10;CATAMARCA;2018;1.233.924
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;10;CATAMARCA;2018;45.003.335
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;10;CATAMARCA;2018;7.181.605
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;10;CATAMARCA;2018;52.184.939
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;14;CORDOBA;2018;3.370.342
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;14;CORDOBA;2018;240.863
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;14;CORDOBA;2018;6.415.816
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;14;CORDOBA;2018;5.098.913
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;14;CORDOBA;2018;9.040.241
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;14;CORDOBA;2018;14.547.037
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;14;CORDOBA;2018;21.846
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;14;CORDOBA;2018;22.698.023
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;14;CORDOBA;2018;18.795.592
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;14;CORDOBA;2018;140.391
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;14;CORDOBA;2018;163.240
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;14;CORDOBA;2018;31.766.467
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;14;CORDOBA;2018;2.967.209
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;14;CORDOBA;2018;32.414
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;14;CORDOBA;2018;159.591
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;14;CORDOBA;2018;42.389.896
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;14;CORDOBA;2018;3.798.240
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;14;CORDOBA;2018;66.204
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;14;CORDOBA;2018;87.773
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;14;CORDOBA;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;14;CORDOBA;2018;188.489
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;14;CORDOBA;2018;60.962
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;14;CORDOBA;2018;370.776
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;14;CORDOBA;2018;71.675
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;14;CORDOBA;2018;133.270
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;14;CORDOBA;2018;1.778.996
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;14;CORDOBA;2018;1.153.860
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;14;CORDOBA;2018;16.874.431
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;14;CORDOBA;2018;548.880
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;14;CORDOBA;2018;240.614
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;14;CORDOBA;2018;3.570.524
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;14;CORDOBA;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;14;CORDOBA;2018;15.422.413
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;14;CORDOBA;2018;3.109.926
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;14;CORDOBA;2018;40.896.116
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;14;CORDOBA;2018;61.858.373
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;14;CORDOBA;2018;1.501.018
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;14;CORDOBA;2018;2.140.867
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;14;CORDOBA;2018;9.232.528
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;14;CORDOBA;2018;2.377.130
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;14;CORDOBA;2018;458.686
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;14;CORDOBA;2018;13.365.833
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;14;CORDOBA;2018;4.546.773
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;14;CORDOBA;2018;982.265
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;14;CORDOBA;2018;2.118.477
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;14;CORDOBA;2018;1.673.848
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;14;CORDOBA;2018;28.194.471
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;14;CORDOBA;2018;2.528.890
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;14;CORDOBA;2018;14.474.773
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;14;CORDOBA;2018;1.182.025
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;14;CORDOBA;2018;2.376.926
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;14;CORDOBA;2018;1.061.270
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;14;CORDOBA;2018;25.368.627
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;14;CORDOBA;2018;178.695.046
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;14;CORDOBA;2018;7.669.568
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;14;CORDOBA;2018;988.139
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;14;CORDOBA;2018;10.132.335
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;14;CORDOBA;2018;19.396.130
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;14;CORDOBA;2018;24.767.086
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;14;CORDOBA;2018;27.569.440
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;14;CORDOBA;2018;56.962.502
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;14;CORDOBA;2018;69.019.302
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;14;CORDOBA;2018;26.641.181
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;14;CORDOBA;2018;843.504.538
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;14;CORDOBA;2018;134.605.941
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;14;CORDOBA;2018;978.110.479
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.068.064
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;18;CORRIENTES;2018;39.997
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;2.907
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;18;CORRIENTES;2018;187.979
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;18;CORRIENTES;2018;270.577
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;18;CORRIENTES;2018;5.424.400
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;2.671.719
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;461.985
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.208.265
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.269.924
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;18;CORRIENTES;2018;65.453
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.055.855
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;18;CORRIENTES;2018;3.375
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;18;CORRIENTES;2018;732.183
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;18;CORRIENTES;2018;66.203
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;607.285
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;18;CORRIENTES;2018;71.536
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;18;CORRIENTES;2018;369
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;18;CORRIENTES;2018;338.791
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.069.472
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;44.831
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;18;CORRIENTES;2018;137.475
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;18;CORRIENTES;2018;5.938.499
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;18;CORRIENTES;2018;110.664
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.147.722
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;18;CORRIENTES;2018;107.252
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;18;CORRIENTES;2018;178.549
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;18;CORRIENTES;2018;14.970
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;18;CORRIENTES;2018;19.064
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;18;CORRIENTES;2018;946.182
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.941.118
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;18;CORRIENTES;2018;9.847.901
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;18;CORRIENTES;2018;226.540
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;18;CORRIENTES;2018;9.348.514
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;18;CORRIENTES;2018;38.983
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;18;CORRIENTES;2018;424.971
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;18;CORRIENTES;2018;203.300
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;18;CORRIENTES;2018;75.146
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;18;CORRIENTES;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;18;CORRIENTES;2018;2.232.782
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;18;CORRIENTES;2018;39.104.183
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;18;CORRIENTES;2018;1.268.891
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;18;CORRIENTES;2018;106.164
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;18;CORRIENTES;2018;495.164
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;18;CORRIENTES;2018;2.957.387
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;18;CORRIENTES;2018;5.725.780
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;18;CORRIENTES;2018;3.654.197
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;18;CORRIENTES;2018;6.317.783
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;18;CORRIENTES;2018;6.150.090
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;18;CORRIENTES;2018;5.873.481
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;18;CORRIENTES;2018;121.253.920
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;18;CORRIENTES;2018;19.349.627
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;18;CORRIENTES;2018;140.603.546
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;22;CHACO;2018;3.165.468
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;22;CHACO;2018;131.802
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;22;CHACO;2018;905
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;22;CHACO;2018;214.462
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;22;CHACO;2018;770.101
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;22;CHACO;2018;4.160.025
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;22;CHACO;2018;804.245
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;22;CHACO;2018;2.217.327
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;22;CHACO;2018;1.084.355
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;22;CHACO;2018;4.239
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;22;CHACO;2018;0
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;22;CHACO;2018;594.871
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;22;CHACO;2018;32.697
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;22;CHACO;2018;3.491
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;22;CHACO;2018;8.297
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;22;CHACO;2018;3.750.416
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;22;CHACO;2018;2.567.147
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;22;CHACO;2018;9.775
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;22;CHACO;2018;43.841
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;22;CHACO;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;22;CHACO;2018;23.508
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;22;CHACO;2018;1.366
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;22;CHACO;2018;29.072
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;22;CHACO;2018;6.474
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;22;CHACO;2018;5.451
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;22;CHACO;2018;12.932
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;22;CHACO;2018;9.048
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;22;CHACO;2018;37.988
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;22;CHACO;2018;2.277
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;22;CHACO;2018;62.402
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;22;CHACO;2018;44.590
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;22;CHACO;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;22;CHACO;2018;1.108.957
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;22;CHACO;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;22;CHACO;2018;3.395.752
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;22;CHACO;2018;10.744.514
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;22;CHACO;2018;86.301
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;22;CHACO;2018;3.030.943
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;22;CHACO;2018;1.498.843
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;22;CHACO;2018;48.361
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;22;CHACO;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;22;CHACO;2018;188.525
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;22;CHACO;2018;432.711
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;22;CHACO;2018;15.410
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;22;CHACO;2018;81.233
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;22;CHACO;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;22;CHACO;2018;552.462
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;22;CHACO;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;22;CHACO;2018;165.285
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;22;CHACO;2018;42.650
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;22;CHACO;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;22;CHACO;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;22;CHACO;2018;4.561.447
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;22;CHACO;2018;31.676.599
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;22;CHACO;2018;859.886
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;22;CHACO;2018;40.832
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;22;CHACO;2018;354.824
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;22;CHACO;2018;2.968.207
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;22;CHACO;2018;1.480.601
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;22;CHACO;2018;2.678.863
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;22;CHACO;2018;7.728.306
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;22;CHACO;2018;9.451.470
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;22;CHACO;2018;5.511.663
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;22;CHACO;2018;108.503.217
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;22;CHACO;2018;17.314.877
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;22;CHACO;2018;125.818.094
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;26;CHUBUT;2018;466.130
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;26;CHUBUT;2018;21.863
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;26;CHUBUT;2018;44.115
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;26;CHUBUT;2018;30.620
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;26;CHUBUT;2018;218.002
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;26;CHUBUT;2018;573.098
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.319
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;26;CHUBUT;2018;35.981
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.037.651
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;26;CHUBUT;2018;9.510
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;26;CHUBUT;2018;11.140
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;26;CHUBUT;2018;197.812
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;26;CHUBUT;2018;38
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;26;CHUBUT;2018;2.435
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;26;CHUBUT;2018;64.857
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;26;CHUBUT;2018;97.518
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;26;CHUBUT;2018;12.353
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;26;CHUBUT;2018;2.832
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.999.649
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;26;CHUBUT;2018;23.141.578
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.184
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.179
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;26;CHUBUT;2018;31.016
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;26;CHUBUT;2018;5.392
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;26;CHUBUT;2018;242.582
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;26;CHUBUT;2018;73.075
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;26;CHUBUT;2018;34.403
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;26;CHUBUT;2018;31.419
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;26;CHUBUT;2018;2.648
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;26;CHUBUT;2018;850
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;26;CHUBUT;2018;22.488.354
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.766.486
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;26;CHUBUT;2018;3.323.502
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;26;CHUBUT;2018;13.177.177
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;26;CHUBUT;2018;75.513
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;26;CHUBUT;2018;576.405
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;26;CHUBUT;2018;331.087
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;26;CHUBUT;2018;15.818.798
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;26;CHUBUT;2018;77.966
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;26;CHUBUT;2018;11.143.687
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.799.408
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;26;CHUBUT;2018;101.549
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;26;CHUBUT;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;26;CHUBUT;2018;2.567.908
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;26;CHUBUT;2018;34.990.865
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;26;CHUBUT;2018;1.617.913
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;26;CHUBUT;2018;57.165
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;26;CHUBUT;2018;278.034
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;26;CHUBUT;2018;2.870.829
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;26;CHUBUT;2018;3.543.414
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;26;CHUBUT;2018;7.974.744
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;26;CHUBUT;2018;8.531.947
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;26;CHUBUT;2018;4.766.382
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;26;CHUBUT;2018;7.298.214
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;26;CHUBUT;2018;173.569.596
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;26;CHUBUT;2018;27.698.130
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;26;CHUBUT;2018;201.267.727
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;298.573
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;863.249
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;5.526
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;34.137.035
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;2.677.737
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;6.947.937
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;13.080.100
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;4.098.798
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;5.291.101
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;2.293.728
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;173.174
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;5.048.570
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;105.750
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;172.557
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;153.234
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;11.287.485
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;159.825
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;466
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;142.104
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;384.323
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;13.790
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;12.842
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;285.630
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;62.806
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;941.391
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;197.831
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;236.860
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;365.969
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;33.210
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;65.662
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;19.508
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;2.369.721
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;264.144
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;2.942.985
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;14.524.437
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;1.052.562
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;7.689.393
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;219.485
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;332.690
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;888.812
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;115.898
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;228.736
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;41.403
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;6.469.004
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;304.964
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;1.387.393
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;582.889
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;258.589
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;2.323.080
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;45.355.760
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;1.822.158
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;167.412
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;492.516
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;5.128.542
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;3.607.134
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;5.765.598
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;14.359.297
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;24.678.682
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;9.369.017
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;242.299.073
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;38.665.939
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;30;ENTRE RIOS;2018;280.965.012
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;34;FORMOSA;2018;166.842
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;34;FORMOSA;2018;21.745
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;34;FORMOSA;2018;246
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;34;FORMOSA;2018;44.626
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;34;FORMOSA;2018;410.750
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;34;FORMOSA;2018;2.157.079
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;34;FORMOSA;2018;108.584
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;34;FORMOSA;2018;261.710
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;34;FORMOSA;2018;129.099
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;34;FORMOSA;2018;1.166
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;34;FORMOSA;2018;7
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;34;FORMOSA;2018;88.062
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;34;FORMOSA;2018;23.527
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;34;FORMOSA;2018;6.810
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;34;FORMOSA;2018;727
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;34;FORMOSA;2018;68.690
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;34;FORMOSA;2018;23.042
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;34;FORMOSA;2018;5.155
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;34;FORMOSA;2018;40.060
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;34;FORMOSA;2018;125
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;34;FORMOSA;2018;523
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;34;FORMOSA;2018;2.549
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;34;FORMOSA;2018;568
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;34;FORMOSA;2018;974
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;34;FORMOSA;2018;1.132
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;34;FORMOSA;2018;3.770
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;34;FORMOSA;2018;4.566
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;34;FORMOSA;2018;200
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;34;FORMOSA;2018;7.239
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;34;FORMOSA;2018;671.638
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;34;FORMOSA;2018;70.302
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;34;FORMOSA;2018;968.151
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;34;FORMOSA;2018;6.580.587
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;34;FORMOSA;2018;160.273
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;34;FORMOSA;2018;143.523
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;34;FORMOSA;2018;24.079
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;34;FORMOSA;2018;676.304
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;34;FORMOSA;2018;14.917.494
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;34;FORMOSA;2018;235.743
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;34;FORMOSA;2018;0
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;34;FORMOSA;2018;7.944
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;34;FORMOSA;2018;1.496.726
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;34;FORMOSA;2018;809.715
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;34;FORMOSA;2018;797.267
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;34;FORMOSA;2018;2.808.283
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;34;FORMOSA;2018;2.003.481
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;34;FORMOSA;2018;3.322.081
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;34;FORMOSA;2018;39.273.163
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;34;FORMOSA;2018;6.267.187
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;34;FORMOSA;2018;45.540.351
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;38;JUJUY;2018;23.144
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;38;JUJUY;2018;24.415
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;38;JUJUY;2018;2.982.249
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;38;JUJUY;2018;131.742
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;38;JUJUY;2018;194.749
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;38;JUJUY;2018;389.898
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;38;JUJUY;2018;1.592
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;38;JUJUY;2018;181.803
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;38;JUJUY;2018;571.828
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;38;JUJUY;2018;315.631
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;38;JUJUY;2018;69.945
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;38;JUJUY;2018;71.410
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;38;JUJUY;2018;657.199
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;38;JUJUY;2018;418.875
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;38;JUJUY;2018;62.506
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;38;JUJUY;2018;154.084
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;38;JUJUY;2018;14.913
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;38;JUJUY;2018;4.450
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;38;JUJUY;2018;153.997
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;38;JUJUY;2018;613.028
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;38;JUJUY;2018;480
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;38;JUJUY;2018;35.098
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;38;JUJUY;2018;6.509
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;38;JUJUY;2018;112.929
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;38;JUJUY;2018;15.571
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;38;JUJUY;2018;120.483
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;38;JUJUY;2018;38.064
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;38;JUJUY;2018;6.076
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;38;JUJUY;2018;3.433
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;38;JUJUY;2018;111.475
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;38;JUJUY;2018;5.102.450
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;38;JUJUY;2018;358.135
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;38;JUJUY;2018;1.237.884
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;38;JUJUY;2018;8.066.711
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;38;JUJUY;2018;16.952
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;38;JUJUY;2018;215.109
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;38;JUJUY;2018;66.271
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;38;JUJUY;2018;135.395
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;38;JUJUY;2018;30.465
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;38;JUJUY;2018;1.483.867
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;38;JUJUY;2018;16.050.308
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;38;JUJUY;2018;199.060
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;38;JUJUY;2018;0
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;38;JUJUY;2018;84.734
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;38;JUJUY;2018;3.429.847
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;38;JUJUY;2018;1.723.470
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;38;JUJUY;2018;3.433.150
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;38;JUJUY;2018;5.656.090
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;38;JUJUY;2018;6.426.312
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;38;JUJUY;2018;3.524.378
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;38;JUJUY;2018;64.728.164
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;38;JUJUY;2018;10.329.281
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;38;JUJUY;2018;75.057.445
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;42;LA PAMPA;2018;99.636
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;42;LA PAMPA;2018;234.646
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;17.238
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;42;LA PAMPA;2018;414.119
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;42;LA PAMPA;2018;672.852
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;42;LA PAMPA;2018;6.229.839
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.718
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;3.462.666
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.798.275
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;42;LA PAMPA;2018;4.161
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.704.535
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;42;LA PAMPA;2018;4.703
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;42;LA PAMPA;2018;3.172
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;42;LA PAMPA;2018;9.002
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;2.743.158
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;42;LA PAMPA;2018;771.713
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;42;LA PAMPA;2018;10.755
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;42;LA PAMPA;2018;100.733
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.542
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;725
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;42;LA PAMPA;2018;60.335
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;42;LA PAMPA;2018;7.024
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;42;LA PAMPA;2018;5.785
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.089.023
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;42;LA PAMPA;2018;9.155
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;42;LA PAMPA;2018;229.826
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;42;LA PAMPA;2018;2.470
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;42;LA PAMPA;2018;128.069
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;42;LA PAMPA;2018;16.664.837
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.575.232
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.339.034
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;42;LA PAMPA;2018;4.663.768
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;42;LA PAMPA;2018;158.732
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;42;LA PAMPA;2018;190.364
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;42;LA PAMPA;2018;323.647
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;42;LA PAMPA;2018;63.766
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;42;LA PAMPA;2018;315.762
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;42;LA PAMPA;2018;7.399.219
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;42;LA PAMPA;2018;177.688
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;42;LA PAMPA;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.201.336
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;42;LA PAMPA;2018;20.249.439
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;42;LA PAMPA;2018;617.564
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;42;LA PAMPA;2018;138.829
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;42;LA PAMPA;2018;59.579
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.164.922
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.270.471
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.582.404
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;42;LA PAMPA;2018;3.860.539
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;42;LA PAMPA;2018;3.623.213
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;42;LA PAMPA;2018;1.353.135
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;42;LA PAMPA;2018;87.810.355
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;42;LA PAMPA;2018;14.012.723
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;42;LA PAMPA;2018;101.823.078
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;46;LA RIOJA;2018;1.697.417
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;46;LA RIOJA;2018;31.835
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;793
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;46;LA RIOJA;2018;155.833
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;46;LA RIOJA;2018;355.671
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;46;LA RIOJA;2018;267.151
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;2.230
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;146.396
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;323.367
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;46;LA RIOJA;2018;73.617
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;46;LA RIOJA;2018;119.752
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;46;LA RIOJA;2018;10.645
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;46;LA RIOJA;2018;6.463
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;46;LA RIOJA;2018;4.435
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;46;LA RIOJA;2018;129.211
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;164.883
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;46;LA RIOJA;2018;20.886
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;46;LA RIOJA;2018;5.734
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;46;LA RIOJA;2018;10.783
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;2.002
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;8.978
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;46;LA RIOJA;2018;2.056.417
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;46;LA RIOJA;2018;9.117
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;46;LA RIOJA;2018;61.707
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;46;LA RIOJA;2018;18.871
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;46;LA RIOJA;2018;116.189
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;46;LA RIOJA;2018;53.123
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;46;LA RIOJA;2018;2.959.649
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;46;LA RIOJA;2018;1.501
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;46;LA RIOJA;2018;70.302
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;46;LA RIOJA;2018;664.700
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;46;LA RIOJA;2018;3.375.278
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;46;LA RIOJA;2018;283.560
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;46;LA RIOJA;2018;11.696
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;46;LA RIOJA;2018;359.943
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;46;LA RIOJA;2018;514.687
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;46;LA RIOJA;2018;73.838
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;46;LA RIOJA;2018;121.858
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;46;LA RIOJA;2018;690.268
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;46;LA RIOJA;2018;11.823.742
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;46;LA RIOJA;2018;237.375
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;46;LA RIOJA;2018;0
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;46;LA RIOJA;2018;13.240
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;46;LA RIOJA;2018;728.527
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;46;LA RIOJA;2018;980.462
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;46;LA RIOJA;2018;631.200
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;46;LA RIOJA;2018;3.346.730
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;46;LA RIOJA;2018;2.037.570
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;46;LA RIOJA;2018;1.874.086
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;46;LA RIOJA;2018;36.653.719
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;46;LA RIOJA;2018;5.849.178
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;46;LA RIOJA;2018;42.502.897
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;50;MENDOZA;2018;813.088
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;50;MENDOZA;2018;173.636
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;50;MENDOZA;2018;530.621
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;50;MENDOZA;2018;525.013
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;50;MENDOZA;2018;549.334
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.469.096
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;50;MENDOZA;2018;2.217
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;50;MENDOZA;2018;281.082
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;50;MENDOZA;2018;2.371.032
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;50;MENDOZA;2018;812.400
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;50;MENDOZA;2018;2.321.864
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;50;MENDOZA;2018;638.565
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.366
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;50;MENDOZA;2018;4.093
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;50;MENDOZA;2018;5.318.811
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;50;MENDOZA;2018;163.920
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;50;MENDOZA;2018;22.437
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;50;MENDOZA;2018;47.486
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;50;MENDOZA;2018;45.865
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;50;MENDOZA;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.990
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;50;MENDOZA;2018;14.561
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;50;MENDOZA;2018;46.047.099
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;50;MENDOZA;2018;9.064
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.355.417
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.014.432
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;50;MENDOZA;2018;2.080.338
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;50;MENDOZA;2018;52.813
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.900.540
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;50;MENDOZA;2018;3.310
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;50;MENDOZA;2018;80.622.130
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;50;MENDOZA;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;50;MENDOZA;2018;4.220.756
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.861.807
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;50;MENDOZA;2018;5.770.371
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;50;MENDOZA;2018;30.155.225
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;50;MENDOZA;2018;305.135
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;50;MENDOZA;2018;426.300
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;50;MENDOZA;2018;3.888.910
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;50;MENDOZA;2018;1.019.301
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;50;MENDOZA;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;50;MENDOZA;2018;316.056
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;50;MENDOZA;2018;2.525.339
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;50;MENDOZA;2018;70.047
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;50;MENDOZA;2018;162.466
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;50;MENDOZA;2018;67.033
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;50;MENDOZA;2018;8.792.180
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;50;MENDOZA;2018;96.884
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;50;MENDOZA;2018;3.878.738
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;50;MENDOZA;2018;804.265
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;50;MENDOZA;2018;183.632
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;50;MENDOZA;2018;30.557
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;50;MENDOZA;2018;10.177.612
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;50;MENDOZA;2018;80.191.803
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;50;MENDOZA;2018;4.593.338
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;50;MENDOZA;2018;930.974
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;50;MENDOZA;2018;2.008.461
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;50;MENDOZA;2018;9.460.031
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;50;MENDOZA;2018;10.967.331
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;50;MENDOZA;2018;16.285.057
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;50;MENDOZA;2018;24.728.871
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;50;MENDOZA;2018;28.159.483
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;50;MENDOZA;2018;15.760.945
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;50;MENDOZA;2018;417.032.531
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;50;MENDOZA;2018;66.549.797
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;50;MENDOZA;2018;483.582.329
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;54;MISIONES;2018;68.623
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;54;MISIONES;2018;91.759
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;54;MISIONES;2018;48.998
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;54;MISIONES;2018;705.560
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;54;MISIONES;2018;744.828
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;54;MISIONES;2018;940.145
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;54;MISIONES;2018;140.120
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;54;MISIONES;2018;630.570
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;54;MISIONES;2018;1.279.074
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;54;MISIONES;2018;211.108
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;54;MISIONES;2018;4.444
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;54;MISIONES;2018;456.960
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;54;MISIONES;2018;64.181
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;54;MISIONES;2018;160.586
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;54;MISIONES;2018;74.617
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;54;MISIONES;2018;1.040.916
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;54;MISIONES;2018;129.743
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;54;MISIONES;2018;87
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;54;MISIONES;2018;4.851
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;54;MISIONES;2018;2.442.919
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;54;MISIONES;2018;550.645
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;54;MISIONES;2018;257.962
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;54;MISIONES;2018;39.722.657
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;54;MISIONES;2018;56.244
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;54;MISIONES;2018;112.961
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;54;MISIONES;2018;79.831
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;54;MISIONES;2018;330.960
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;54;MISIONES;2018;20.124
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;54;MISIONES;2018;9.811
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;54;MISIONES;2018;1.522.602
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;54;MISIONES;2018;2.249.385
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;54;MISIONES;2018;13.623.295
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;54;MISIONES;2018;46.233
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;54;MISIONES;2018;16.140.872
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;54;MISIONES;2018;205.159
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;54;MISIONES;2018;398.926
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;54;MISIONES;2018;691.361
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;54;MISIONES;2018;5.203.535
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;54;MISIONES;2018;580.549
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;54;MISIONES;2018;123.889
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;54;MISIONES;2018;116.941
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;54;MISIONES;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;54;MISIONES;2018;2.538.585
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;54;MISIONES;2018;37.246.923
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;54;MISIONES;2018;1.593.826
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;54;MISIONES;2018;61.248
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;54;MISIONES;2018;161.524
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;54;MISIONES;2018;2.293.778
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;54;MISIONES;2018;4.593.987
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;54;MISIONES;2018;7.159.102
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;54;MISIONES;2018;7.347.094
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;54;MISIONES;2018;15.377.854
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;54;MISIONES;2018;5.249.707
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;54;MISIONES;2018;174.907.660
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;54;MISIONES;2018;27.911.658
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;54;MISIONES;2018;202.819.318
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;58;NEUQUEN;2018;101.786
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;58;NEUQUEN;2018;22.958
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;52.366
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;58;NEUQUEN;2018;35.777
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;58;NEUQUEN;2018;246.592
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;58;NEUQUEN;2018;408.967
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;1.141
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;31.864
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;670.115
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;58;NEUQUEN;2018;13.090
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;58;NEUQUEN;2018;33.479
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;58;NEUQUEN;2018;330.134
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;58;NEUQUEN;2018;133
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;58;NEUQUEN;2018;2.107
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;58;NEUQUEN;2018;6.895.458
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;84.368
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;58;NEUQUEN;2018;10.687
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;58;NEUQUEN;2018;46.647
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;58;NEUQUEN;2018;90.000
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;1.024
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;1.714
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;58;NEUQUEN;2018;319.442
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;58;NEUQUEN;2018;4.665
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;58;NEUQUEN;2018;263.968
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;58;NEUQUEN;2018;252.520
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;58;NEUQUEN;2018;43.276
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;58;NEUQUEN;2018;27.182
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;58;NEUQUEN;2018;44.291
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;58;NEUQUEN;2018;764
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;58;NEUQUEN;2018;196.107.460
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;58;NEUQUEN;2018;2.164.465
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;58;NEUQUEN;2018;3.063.402
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;58;NEUQUEN;2018;21.400.662
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;58;NEUQUEN;2018;277.396
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;58;NEUQUEN;2018;674.584
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;58;NEUQUEN;2018;1.312.612
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;58;NEUQUEN;2018;721.695
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;58;NEUQUEN;2018;232.599
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;58;NEUQUEN;2018;5.685.169
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;58;NEUQUEN;2018;3.591.243
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;58;NEUQUEN;2018;62.960
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;58;NEUQUEN;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;58;NEUQUEN;2018;5.369.940
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;58;NEUQUEN;2018;43.368.980
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;58;NEUQUEN;2018;817.811
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;58;NEUQUEN;2018;175.578
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;58;NEUQUEN;2018;300.541
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;58;NEUQUEN;2018;3.231.486
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;58;NEUQUEN;2018;6.940.463
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;58;NEUQUEN;2018;6.355.568
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;58;NEUQUEN;2018;11.488.545
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;58;NEUQUEN;2018;6.005.980
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;58;NEUQUEN;2018;4.834.964
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;58;NEUQUEN;2018;334.220.618
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;58;NEUQUEN;2018;53.334.723
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;58;NEUQUEN;2018;387.555.341
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;101.513
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;76.339
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;760.119
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;646.722
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;236.443
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;1.285.377
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;4.234
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;186.452
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;1.373.199
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;425.037
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;760.747
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;359.061
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;64
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;7.818
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;42.659.658
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;313.603
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;42.553
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;4.493
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;523.741
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;1.439.879
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;3.801
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;2.839
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;290.467
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;17.311
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;585.364
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;884.382
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;655.982
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;100.871
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;81.299
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;4.718
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;32.923.158
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;2.194.847
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;2.422.785
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;12.297.930
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;57.020
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;767.833
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;127.531
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;193.616
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;283.314
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;829.031
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;52.805
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;31.294
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;2.654.017
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;44.748.133
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;955.873
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;677.814
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;270.090
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;2.683.288
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;5.990.236
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;6.383.422
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;11.519.148
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;8.426.552
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;5.163.385
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;195.487.208
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;62;RIO NEGRO;2018;31.195.730
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;62;RIO NEGRO;2018;226.682.937
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;66;SALTA;2018;189.455
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;66;SALTA;2018;41.183
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;66;SALTA;2018;1.053.568
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;66;SALTA;2018;694.501
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;66;SALTA;2018;879.119
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;66;SALTA;2018;2.407.103
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;66;SALTA;2018;11.716
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;66;SALTA;2018;2.883.341
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;66;SALTA;2018;1.979.875
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;66;SALTA;2018;327.291
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;66;SALTA;2018;163.109
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;66;SALTA;2018;749.106
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;66;SALTA;2018;12.563.524
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;66;SALTA;2018;477.230
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;66;SALTA;2018;221.984
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;66;SALTA;2018;3.384.401
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;66;SALTA;2018;113.938
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;66;SALTA;2018;7.874
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;66;SALTA;2018;77.765
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;66;SALTA;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;66;SALTA;2018;5.560.854
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;66;SALTA;2018;6.965
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;66;SALTA;2018;1.272.600
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;66;SALTA;2018;47.907
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;66;SALTA;2018;292.385
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;66;SALTA;2018;98.208
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;66;SALTA;2018;375.385
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;66;SALTA;2018;287.536
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;66;SALTA;2018;70.011
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;66;SALTA;2018;25.677
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;66;SALTA;2018;9.780.256
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;66;SALTA;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;66;SALTA;2018;3.949.532
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;66;SALTA;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;66;SALTA;2018;2.986.335
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;66;SALTA;2018;15.996.588
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;66;SALTA;2018;49.315
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;66;SALTA;2018;79.638
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;66;SALTA;2018;1.148.830
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;66;SALTA;2018;249.245
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;66;SALTA;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;66;SALTA;2018;74.855
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;66;SALTA;2018;310.565
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;66;SALTA;2018;25.917
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;66;SALTA;2018;91.922
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;66;SALTA;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;66;SALTA;2018;519.409
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;66;SALTA;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;66;SALTA;2018;505.567
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;66;SALTA;2018;71.084
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;66;SALTA;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;66;SALTA;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;66;SALTA;2018;3.886.539
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;66;SALTA;2018;31.320.960
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;66;SALTA;2018;1.693.193
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;66;SALTA;2018;224.577
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;66;SALTA;2018;357.472
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;66;SALTA;2018;3.884.275
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;66;SALTA;2018;5.115.068
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;66;SALTA;2018;5.316.637
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;66;SALTA;2018;11.458.371
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;66;SALTA;2018;14.269.995
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;66;SALTA;2018;8.551.864
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;66;SALTA;2018;158.181.621
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;66;SALTA;2018;25.242.527
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;66;SALTA;2018;183.424.148
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.338.795
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;70;SAN JUAN;2018;10.497
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;520
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;70;SAN JUAN;2018;59.431
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;70;SAN JUAN;2018;132.501
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;70;SAN JUAN;2018;102.427
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.462
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;100.951
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.573.985
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;70;SAN JUAN;2018;146.105
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;70;SAN JUAN;2018;253.529
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;70;SAN JUAN;2018;270.709
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;70;SAN JUAN;2018;3.324
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;70;SAN JUAN;2018;2.790
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;70;SAN JUAN;2018;329.760
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;108.104
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;70;SAN JUAN;2018;13.693
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.595
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;70;SAN JUAN;2018;3.609
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.312
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;4.117
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;70;SAN JUAN;2018;11.480.340
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;70;SAN JUAN;2018;5.977
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;70;SAN JUAN;2018;115.583
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;70;SAN JUAN;2018;56.316
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;70;SAN JUAN;2018;251.370
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;70;SAN JUAN;2018;34.830
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.520.727
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.358
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;12.036.562
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;70;SAN JUAN;2018;4.634.107
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;70;SAN JUAN;2018;23.797
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;70;SAN JUAN;2018;3.097.119
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;70;SAN JUAN;2018;17.898.667
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.189.719
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;70;SAN JUAN;2018;411.897
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;70;SAN JUAN;2018;124.759
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;70;SAN JUAN;2018;2.590.824
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;70;SAN JUAN;2018;130.287
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;70;SAN JUAN;2018;713.007
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;70;SAN JUAN;2018;908.226
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;70;SAN JUAN;2018;296.522
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;70;SAN JUAN;2018;143.464
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;70;SAN JUAN;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;70;SAN JUAN;2018;3.004.970
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;70;SAN JUAN;2018;20.069.733
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;70;SAN JUAN;2018;992.979
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;70;SAN JUAN;2018;102.080
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;70;SAN JUAN;2018;243.610
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;70;SAN JUAN;2018;1.857.383
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;70;SAN JUAN;2018;3.145.020
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;70;SAN JUAN;2018;3.732.364
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;70;SAN JUAN;2018;8.831.129
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;70;SAN JUAN;2018;10.353.677
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;70;SAN JUAN;2018;4.438.278
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;70;SAN JUAN;2018;118.895.898
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;70;SAN JUAN;2018;18.973.335
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;70;SAN JUAN;2018;137.869.233
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;74;SAN LUIS;2018;1.148.555
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;74;SAN LUIS;2018;67.145
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;1.178.792
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;74;SAN LUIS;2018;502.828
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;74;SAN LUIS;2018;925.176
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;74;SAN LUIS;2018;3.423.657
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;837
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;3.086.073
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;2.175.623
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;74;SAN LUIS;2018;2.065
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;74;SAN LUIS;2018;359
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;74;SAN LUIS;2018;922.854
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;74;SAN LUIS;2018;97.520
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;74;SAN LUIS;2018;1.546
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;74;SAN LUIS;2018;10.779
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;2.060.840
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;74;SAN LUIS;2018;43.493
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;74;SAN LUIS;2018;6.545
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;74;SAN LUIS;2018;24.186
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;752
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;11.034
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;74;SAN LUIS;2018;26.454
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;74;SAN LUIS;2018;3.423
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;74;SAN LUIS;2018;68.657
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;74;SAN LUIS;2018;96.785
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;74;SAN LUIS;2018;153.537
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;74;SAN LUIS;2018;498.692
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;74;SAN LUIS;2018;5.153
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;74;SAN LUIS;2018;83.043
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;74;SAN LUIS;2018;27.869
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;74;SAN LUIS;2018;1.682.391
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;74;SAN LUIS;2018;1.016.317
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;74;SAN LUIS;2018;5.264.271
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;74;SAN LUIS;2018;121.746
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;74;SAN LUIS;2018;276.392
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;74;SAN LUIS;2018;768.891
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;74;SAN LUIS;2018;3.571.274
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;74;SAN LUIS;2018;4.230.696
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;74;SAN LUIS;2018;823.513
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;74;SAN LUIS;2018;764.226
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;74;SAN LUIS;2018;788.017
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;74;SAN LUIS;2018;133.682
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;74;SAN LUIS;2018;1.801.306
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;74;SAN LUIS;2018;16.122.073
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;74;SAN LUIS;2018;342.980
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;74;SAN LUIS;2018;0
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;74;SAN LUIS;2018;414.402
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;74;SAN LUIS;2018;2.344.270
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;74;SAN LUIS;2018;2.289.517
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;74;SAN LUIS;2018;1.685.560
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;74;SAN LUIS;2018;4.350.113
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;74;SAN LUIS;2018;7.303.507
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;74;SAN LUIS;2018;3.215.876
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;74;SAN LUIS;2018;75.965.292
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;74;SAN LUIS;2018;12.122.495
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;74;SAN LUIS;2018;88.087.787
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;326
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;452
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;387
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;2.484
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;19.228
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;187.644
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;1.089
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;28.074
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;1.160.618
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;2.637
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;193
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;51.257
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;6
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;2.011
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;16.405
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;80.517
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;10.199
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;8
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;1.612.432
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;7.536.913
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;978
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;473
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;19.992
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;4.452
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;212.986
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;8.893
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;5.987
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;25.941
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;1.566
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;701
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;93.312.560
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;40.405.635
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;2.178.370
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;1.406.468
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;6.847.604
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;7.705
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;66.236
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;784.468
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;1.899.982
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;19.492.726
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;357.042
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;0
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;83.410
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;2.099.023
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;3.975.955
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;4.877.194
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;4.006.732
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;3.548.079
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;2.805.612
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;199.149.650
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;31.780.180
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;78;SANTA CRUZ;2018;230.929.830
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;82;SANTA FE;2018;4.790.080
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;82;SANTA FE;2018;316.315
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;82;SANTA FE;2018;912.708
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;82;SANTA FE;2018;4.329.122
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;82;SANTA FE;2018;7.587.461
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;82;SANTA FE;2018;16.182.498
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;82;SANTA FE;2018;3.134.652
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;82;SANTA FE;2018;9.513.257
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;82;SANTA FE;2018;15.568.017
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;82;SANTA FE;2018;82.805
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;82;SANTA FE;2018;62.320
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;82;SANTA FE;2018;32.839.925
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;82;SANTA FE;2018;1.681.224
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;82;SANTA FE;2018;42.723
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;82;SANTA FE;2018;103.930
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;82;SANTA FE;2018;155.636.788
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;82;SANTA FE;2018;11.062.218
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;82;SANTA FE;2018;1.399
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;82;SANTA FE;2018;37.607
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;82;SANTA FE;2018;102.146
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;82;SANTA FE;2018;418.907
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;82;SANTA FE;2018;59.630
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;82;SANTA FE;2018;275.110
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;82;SANTA FE;2018;61.263
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;82;SANTA FE;2018;196.151
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;82;SANTA FE;2018;3.428.131
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;82;SANTA FE;2018;164.405
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;82;SANTA FE;2018;413.433
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;82;SANTA FE;2018;25.094
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;82;SANTA FE;2018;143.444
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;82;SANTA FE;2018;3.057.907
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;82;SANTA FE;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;82;SANTA FE;2018;6.007.212
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;82;SANTA FE;2018;3.391.443
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;82;SANTA FE;2018;24.293.314
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;82;SANTA FE;2018;59.136.023
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;82;SANTA FE;2018;2.909.571
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;82;SANTA FE;2018;2.051.859
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;82;SANTA FE;2018;13.514.966
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;82;SANTA FE;2018;18.827.313
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;82;SANTA FE;2018;1.858.268
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;82;SANTA FE;2018;13.443.461
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;82;SANTA FE;2018;6.729.123
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;82;SANTA FE;2018;2.085.870
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;82;SANTA FE;2018;3.567.849
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;82;SANTA FE;2018;435.713
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;82;SANTA FE;2018;10.534.561
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;82;SANTA FE;2018;3.306.163
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;82;SANTA FE;2018;27.110.706
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;82;SANTA FE;2018;1.866.463
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;82;SANTA FE;2018;2.063.979
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;82;SANTA FE;2018;811.688
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;82;SANTA FE;2018;18.058.210
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;82;SANTA FE;2018;171.103.919
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;82;SANTA FE;2018;8.503.236
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;82;SANTA FE;2018;1.351.546
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;82;SANTA FE;2018;6.185.583
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;82;SANTA FE;2018;21.527.612
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;82;SANTA FE;2018;17.056.294
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;82;SANTA FE;2018;32.755.886
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;82;SANTA FE;2018;51.127.064
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;82;SANTA FE;2018;65.176.472
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;82;SANTA FE;2018;44.341.113
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;82;SANTA FE;2018;913.363.151
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;82;SANTA FE;2018;145.753.935
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;82;SANTA FE;2018;1.059.117.087
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.096.486
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;60.394
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;3.263
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;547.235
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;908.942
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;3.530.777
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;1.423
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;5.145.950
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.889.274
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;18.826
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;15.158
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;1.479.257
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.285.790
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.899
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;13.688
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;6.859.886
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;491.323
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;69.758
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;80.663
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;1.320
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.164
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;26.210
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;5.818
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;11.961
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;17.484
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;43.403
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;34.259
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;3.189
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;43.177
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.787
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.415.077
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;1.666.568
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;11.785.756
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;26.198
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;460.048
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;79.265
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;114.611
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;1.360.056
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;19.075.526
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;556.101
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;65.332
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;180.060
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;1.990.826
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.160.147
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;2.014.291
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;5.191.585
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;9.733.479
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;4.001.327
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;89.569.017
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;14.293.369
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;86;SANTIAGO DEL ESTERO;2018;103.862.386
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;90;TUCUMAN;2018;2.069.566
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;90;TUCUMAN;2018;60.268
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;9.904.669
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;90;TUCUMAN;2018;181.253
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;90;TUCUMAN;2018;167.461
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.157.908
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;12.553
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.295.302
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;3.095.203
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;90;TUCUMAN;2018;471.938
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;90;TUCUMAN;2018;609.391
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;90;TUCUMAN;2018;988.345
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;90;TUCUMAN;2018;793.727
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;90;TUCUMAN;2018;11.308.493
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;90;TUCUMAN;2018;319.744
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.977.457
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;90;TUCUMAN;2018;117.593
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;90;TUCUMAN;2018;376
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;90;TUCUMAN;2018;5.376
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;90;TUCUMAN;2018;0
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;128.295
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;6.830
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;90;TUCUMAN;2018;268.166
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;90;TUCUMAN;2018;51.331
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;90;TUCUMAN;2018;306.788
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;90;TUCUMAN;2018;113.779
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;90;TUCUMAN;2018;964.531
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;90;TUCUMAN;2018;299.100
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;90;TUCUMAN;2018;57.190
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;90;TUCUMAN;2018;16.083
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;90;TUCUMAN;2018;2.787
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.207.302
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;90;TUCUMAN;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;90;TUCUMAN;2018;5.606.604
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;90;TUCUMAN;2018;16.935.731
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;90;TUCUMAN;2018;265.067
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;90;TUCUMAN;2018;402.876
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;90;TUCUMAN;2018;549.028
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.979.081
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;90;TUCUMAN;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;90;TUCUMAN;2018;282.787
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;90;TUCUMAN;2018;725.084
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;90;TUCUMAN;2018;109.973
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;90;TUCUMAN;2018;275.765
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;90;TUCUMAN;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.062.428
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;90;TUCUMAN;2018;16.514
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.480.453
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;90;TUCUMAN;2018;276.212
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;90;TUCUMAN;2018;44.471
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;90;TUCUMAN;2018;0
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;90;TUCUMAN;2018;9.186.661
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;90;TUCUMAN;2018;44.546.530
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;90;TUCUMAN;2018;2.046.296
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;90;TUCUMAN;2018;122.497
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;90;TUCUMAN;2018;1.415.323
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;90;TUCUMAN;2018;4.050.177
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;90;TUCUMAN;2018;6.463.990
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;90;TUCUMAN;2018;9.580.167
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;90;TUCUMAN;2018;19.887.895
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;90;TUCUMAN;2018;20.519.806
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;90;TUCUMAN;2018;10.299.099
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;90;TUCUMAN;2018;196.089.319
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;90;TUCUMAN;2018;31.291.814
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;90;TUCUMAN;2018;227.381.133
+1;Agroindustriales;1;Algodón textil;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;351.415
+1;Agroindustriales;2;Apícola;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+1;Agroindustriales;3;Azucarera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;88
+1;Agroindustriales;4;Avícola;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;146
+1;Agroindustriales;5;Porcina;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;54.486
+1;Agroindustriales;6;Bovina;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;75.619
+1;Agroindustriales;7;Arrocera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;247
+1;Agroindustriales;8;Maicera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;6.375
+1;Agroindustriales;9;Triguera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;326.789
+1;Agroindustriales;10;Cítricos dulces;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;599
+1;Agroindustriales;11;Fruta de carozo;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+1;Agroindustriales;12;Láctea;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;63.943
+1;Agroindustriales;13;Legumbres;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+1;Agroindustriales;14;Limón;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;457
+1;Agroindustriales;15;Peras y Manzanas;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;1.296
+1;Agroindustriales;16;Sojera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;18.285
+1;Agroindustriales;17;Girasol;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;2.316
+1;Agroindustriales;18;Caprina;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+1;Agroindustriales;19;Ovina;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;260.990
+1;Agroindustriales;20;Pesca;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;3.724.707
+1;Agroindustriales;21;Tabacalera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;222
+1;Agroindustriales;22;Tealera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;25
+1;Agroindustriales;23;Vitivinícola;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;4.540
+1;Agroindustriales;24;Yerba mate;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;1.011
+1;Agroindustriales;25;Frutas finas;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;28.637
+1;Agroindustriales;26;Cebada;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;2.017
+1;Agroindustriales;27;Hortícola;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;1.422
+1;Agroindustriales;28;Maní;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;5.891
+1;Agroindustriales;29;Olivícola;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;356
+1;Agroindustriales;30;Sorgo;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;159
+2;Energía y minería;31;Hidrocarburos;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;18.681.055
+2;Energía y minería;32;Minería metalífera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+2;Energía y minería;33;Minería no metalífera;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;40.317
+3;Industria manufacturera;34;Equipos y aparatos eléctricos;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;35;Automotriz y autopartista;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;645.434
+3;Industria manufacturera;36;Construcción;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;3.993.488
+3;Industria manufacturera;37;Medicamentos;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;35.445
+3;Industria manufacturera;38;Quimica básica;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;39;Forestal, papel y muebles;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;142.573
+3;Industria manufacturera;40;Siderurgia;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;41;Aluminio;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;42;Maquinaria agrícola;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;43;Plástica;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;896.609
+3;Industria manufacturera;44;Cuero, marroquinería y calzado;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;45;Agroquímica;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;46;Equipamiento médico;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+2;Energía y minería;47;Energía eléctrica;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;48;Aparatos de uso doméstico;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;49;Bienes de capital;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;30.186
+3;Industria manufacturera;50;Químicos de consumo;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;51;Caucho;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+3;Industria manufacturera;52;Electrónica;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;10.091.340
+5;Servicios;53;Servicios empresariales;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;1.105.918
+5;Servicios;54;Comercio;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;10.550.052
+5;Servicios;55;Industrias culturales;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;286.910
+5;Servicios;56;Investigación y desarrollo;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;0
+5;Servicios;57;Software y servicios informáticos;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;78.114
+5;Servicios;58;Telecomunicaciones;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;1.017.053
+5;Servicios;59;Turismo;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;3.542.937
+5;Servicios;60;Transporte y logística;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;3.021.694
+5;Servicios;61;Salud;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;2.378.197
+5;Servicios;62;Educación;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;3.091.266
+5;Servicios;63;Servicios financieros;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;1.618.014
+;Total Cadenas;;Total Cadenas;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;66.178.639
+;Sin asignar a cadenas;99;Sin asignar a cadenas;VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;10.560.747
+;TOTAL ECONOMIA (excl adm pub);;TOTAL ECONOMIA (excl adm pub);VAB;miles de pesos de 2018;94;TIERRA DEL FUEGO;2018;76.739.385
