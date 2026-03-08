@@ -1,0 +1,434 @@
+Provincias por color/giro
+Verde{
+Santa Fé:Comercio                18.733394
+1401                     Sojera                17.039968
+1447                  Educación                 7.135877
+1421               Construcción                 6.474536
+1446                      Salud                 5.597671
+1448      Servicios financieros                 4.854708
+1397                     Láctea                 3.595495
+1445     Transporte y logística                 3.586294
+1434          Bienes de capital                 2.968229
+1420  Automotriz y autopartista                 2.659765
+1443         Telecomunicaciones                 2.356961
+1425                 Siderurgia                 2.061317
+1438    Servicios empresariales                 1.977112
+1444                    Turismo                 1.867416
+1391                     Bovina                 1.771749
+1394                   Triguera                 1.704472
+1424  Forestal, papel y muebles                 1.479692
+1427        Maquinaria agrícola                 1.471864
+1402                    Girasol                 1.211152
+1432          Energía eléctrica                 1.153381
+1393                    Maicera                 1.041563
+Córdoba:   Comercio                21.184835
+325                          Educación                 8.182446
+299                       Construcción                 7.333496
+324                              Salud                 6.753076
+279                             Sojera                 5.025450
+298          Automotriz y autopartista                 4.848358
+275                             Láctea                 3.766010
+310                  Energía eléctrica                 3.342539
+323             Transporte y logística                 3.268440
+326              Servicios financieros                 3.158392
+316            Servicios empresariales                 3.007527
+322                            Turismo                 2.936213
+271                            Maicera                 2.690919
+321                 Telecomunicaciones                 2.299470
+272                           Triguera                 2.228274
+291                               Maní                 2.000515
+296              Minería no metalífera                 1.828373
+269                             Bovina                 1.724595
+312                  Bienes de capital                 1.716028
+305                Maquinaria agrícola                 1.584560
+320  Software y servicios informáticos                 1.201219
+302          Forestal, papel y muebles                 1.094544
+268                            Porcina                 1.071748
+Buenos Aires: Comercio                22.045327
+127                  Educación                10.144898
+101               Construcción                 6.798901
+126                      Salud                 6.535108
+100  Automotriz y autopartista                 4.814012
+125     Transporte y logística                 4.485420
+124                    Turismo                 3.246361
+128      Servicios financieros                 3.154780
+114          Bienes de capital                 2.903908
+123         Telecomunicaciones                 2.530166
+118    Servicios empresariales                 2.322672
+96               Hidrocarburos                 2.152601
+112          Energía eléctrica                 2.138145
+108                   Plástica                 2.051913
+74                    Triguera                 1.838074
+104  Forestal, papel y muebles                 1.820732
+105                 Siderurgia                 1.819241
+71                      Bovina                 1.686957
+81                      Sojera                 1.535569
+98       Minería no metalífera                 1.479753
+77                      Láctea                 1.310736
+120      Industrias culturales                 1.296924
+66              Algodón textil                 1.153359
+85                       Pesca                 1.065593
+San Luis:  Comercio                21.222946
+1315                  Educación                 9.614268
+1289               Construcción                 6.929837
+1314                      Salud                 5.726448
+1296                   Plástica                 5.569249
+1293                 Siderurgia                 4.701192
+1259                     Bovina                 4.506870
+1316      Servicios financieros                 4.233349
+1261                    Maicera                 4.062478
+1311         Telecomunicaciones                 3.085975
+1312                    Turismo                 3.013899
+1262                   Triguera                 2.863970
+1269                     Sojera                 2.712871
+1306    Servicios empresariales                 2.371222
+1313     Transporte y logística                 2.218855
+1286      Minería no metalífera                 2.214684
+1256                  Azucarera                 1.551751
+1254             Algodón textil                 1.511947
+1288  Automotriz y autopartista                 1.337870
+1258                    Porcina                 1.217893
+1265                     Láctea                 1.214836
+1301  Aparatos de uso doméstico                 1.084065
+1303        Químicos de consumo                 1.037338
+1292  Forestal, papel y muebles                 1.012161
+1302          Bienes de capital                 1.006020
+}
+Rojo{
+Rio negro': Comercio                22.890568
+1070           Peras y Manzanas                21.822225
+1086              Hidrocarburos                16.841592
+1091               Construcción                 6.290913
+1116                      Salud                 5.892533
+1117                  Educación                 4.310539
+1115     Transporte y logística                 3.265391
+1114                    Turismo                 3.064260
+1118      Servicios financieros                 2.641290
+1113         Telecomunicaciones                 1.372616
+1108    Servicios empresariales                 1.357642
+1090  Automotriz y autopartista                 1.239357
+1088      Minería no metalífera                 1.122757
+'Neuquen':Hidrocarburos                58.676051
+1043                 Comercio                12.976153
+1025             Construcción                 6.403154
+1050                    Salud                 3.437414
+1048                  Turismo                 2.076611
+1004         Peras y Manzanas                 2.063146
+1049   Transporte y logística                 1.901609
+1051                Educación                 1.797011
+1036        Energía eléctrica                 1.701023
+1042  Servicios empresariales                 1.606705
+1052    Servicios financieros                 1.446638
+1038        Bienes de capital                 1.074513
+'Tierra del fuego': Hidrocarburos                28.228224
+1637                 Comercio                15.941778
+1635              Electrónica                15.248636
+1619             Construcción                 6.034406
+1603                    Pesca                 5.628262
+1642                  Turismo                 5.353596
+1645                Educación                 4.671093
+1643   Transporte y logística                 4.565966
+1644                    Salud                 3.593602
+1646    Servicios financieros                 2.444919
+1636  Servicios empresariales                 1.671110
+1641       Telecomunicaciones                 1.536830
+1626                 Plástica                 1.354831
+,'Chubut',: Comercio                20.159559
+481                      Pesca                13.332737
+492              Hidrocarburos                12.956390
+502                   Aluminio                 9.113807
+497               Construcción                 7.591869
+508          Energía eléctrica                 6.420299
+522                      Salud                 4.915577
+521     Transporte y logística                 4.594551
+524      Servicios financieros                 4.204777
+523                  Educación                 2.746093
+520                    Turismo                 2.041495
+496  Automotriz y autopartista                 1.914795
+519         Telecomunicaciones                 1.653993
+514    Servicios empresariales                 1.479469
+480                      Ovina                 1.152073
+510          Bienes de capital                 1.036707
+494      Minería no metalífera                 1.017739
+'Mendoza',: Hidrocarburos                19.332336
+911                   Comercio                19.229148
+880               Vitivinícola                11.041608
+893               Construcción                 7.230905
+919                  Educación                 6.752347
+918                      Salud                 5.929722
+917     Transporte y logística                 3.904985
+920      Servicios financieros                 3.779308
+916                    Turismo                 2.629850
+910    Servicios empresariales                 2.440484
+915         Telecomunicaciones                 2.268416
+904          Energía eléctrica                 2.108272
+892  Automotriz y autopartista                 1.383674
+872           Peras y Manzanas                 1.275395
+912      Industrias culturales                 1.101434
+890      Minería no metalífera                 1.012093
+'Santa Cruz: Hidrocarburos                46.855498
+1351      Minería metalífera                20.289082
+1373                Comercio                 9.787979
+1339                   Pesca                 3.784547
+1355            Construcción                 3.438421
+1379  Transporte y logística                 2.449010
+1380                   Salud                 2.011920
+1378                 Turismo                 1.996466
+1381               Educación                 1.781614
+1382   Servicios financieros                 1.408796
+1352   Minería no metalífera                 1.093836
+1377      Telecomunicaciones                 1.053993
+}
+
+Naranja{
+Tucuman,                   Cadenas_desc  Participación_Interna_%
+1571                   Comercio                22.717469
+1579                  Educación                10.464520
+1578                      Salud                10.142263
+1553               Construcción                 8.636743
+1531                      Limón                 5.767011
+1580      Servicios financieros                 5.252249
+1520                  Azucarera                 5.051101
+1577     Transporte y logística                 4.885614
+1570    Servicios empresariales                 4.684937
+1576                    Turismo                 3.296452
+1552  Automotriz y autopartista                 2.859209
+1575         Telecomunicaciones                 2.065476
+1526                   Triguera                 1.578466
+1518             Algodón textil                 1.055420
+1572      Industrias culturales                 1.043553
+1557                 Siderurgia                 1.009275
+1533                     Sojera                 1.008447
+Capital Federal,                          Cadenas_desc  Participación_Interna_%
+185                           Comercio                17.418522
+192                              Salud                12.006576
+194              Servicios financieros                11.295604
+167                       Construcción                 8.016049
+193                          Educación                 6.678974
+190                            Turismo                 5.407924
+191             Transporte y logística                 5.319276
+184            Servicios empresariales                 5.159953
+189                 Telecomunicaciones                 4.697954
+188  Software y servicios informáticos                 4.382562
+186              Industrias culturales                 4.046007
+178                  Energía eléctrica                 2.444794
+162                      Hidrocarburos                 1.599717
+132                     Algodón textil                 1.579637
+168                       Medicamentos                 1.317073
+166          Automotriz y autopartista                 1.300416
+La Rioja,                  Cadenas_desc  Participación_Interna_%
+845                   Comercio                32.257961
+827               Construcción                 9.208556
+852                      Salud                 9.130670
+820                  Olivícola                 8.074622
+814               Vitivinícola                 5.610391
+853                  Educación                 5.558972
+854      Servicios financieros                 5.112949
+792             Algodón textil                 4.630954
+850                    Turismo                 2.674932
+849         Telecomunicaciones                 1.987594
+844    Servicios empresariales                 1.883214
+826  Automotriz y autopartista                 1.813459
+851     Transporte y logística                 1.722063
+838          Energía eléctrica                 1.404188
+Catamarca,                  Cadenas_desc  Participación_Interna_%
+251                   Comercio                20.667634
+259                  Educación                12.291283
+229         Minería metalífera                11.463244
+258                      Salud                 9.284695
+233               Construcción                 8.304272
+226                  Olivícola                 3.938588
+230      Minería no metalífera                 3.395402
+198             Algodón textil                 3.311861
+257     Transporte y logística                 3.070359
+260      Servicios financieros                 2.741850
+256                    Turismo                 2.481687
+255         Telecomunicaciones                 2.348104
+232  Automotriz y autopartista                 2.054961
+250    Servicios empresariales                 1.809964
+206                   Triguera                 1.680893
+203                     Bovina                 1.459461
+220               Vitivinícola                 1.153459
+210                  Legumbres                 1.015238
+213                     Sojera                 1.012694
+San Juan,                   Cadenas_desc  Participación_Interna_%
+1241                   Comercio                16.880089
+1223               Construcción                15.054066
+1219         Minería metalífera                10.123614
+1210               Vitivinícola                 9.655792
+1249                  Educación                 8.708187
+1248                      Salud                 7.427615
+1220      Minería no metalífera                 3.897617
+1250      Servicios financieros                 3.732911
+1247     Transporte y logística                 3.139187
+1246                    Turismo                 2.645188
+1222  Automotriz y autopartista                 2.604900
+1240    Servicios empresariales                 2.527396
+1230                   Plástica                 2.179069
+1245         Telecomunicaciones                 1.562193
+1196                   Triguera                 1.323835
+1216                  Olivícola                 1.279041
+1188             Algodón textil                 1.126023
+1224               Medicamentos                 1.000639
+Salta,                   Cadenas_desc  Participación_Interna_%
+1175                   Comercio                19.800632
+1157               Construcción                10.112798
+1183                  Educación                 9.021273
+1134                  Legumbres                 7.942468
+1182                      Salud                 7.243807
+1152              Hidrocarburos                 6.182928
+1184      Servicios financieros                 5.406358
+1142                 Tabacalera                 3.515487
+1181     Transporte y logística                 3.361097
+1180                    Turismo                 3.233668
+1154      Minería no metalífera                 2.496834
+1174    Servicios empresariales                 2.457010
+1179         Telecomunicaciones                 2.455579
+1137                     Sojera                 2.139567
+1156  Automotriz y autopartista                 1.887915
+1129                    Maicera                 1.822804
+1127                     Bovina                 1.521734
+1130                   Triguera                 1.251647
+1176      Industrias culturales                 1.070411
+Formosa,                  Cadenas_desc  Participación_Interna_%
+647                   Comercio                37.983937
+629               Construcción                16.755938
+656      Servicios financieros                 8.458908
+654                      Salud                 7.150641
+599                     Bovina                 5.492501
+655                  Educación                 5.101400
+651         Telecomunicaciones                 3.811065
+628  Automotriz y autopartista                 2.465172
+652                    Turismo                 2.061751
+653     Transporte y logística                 2.030055
+646    Servicios empresariales                 1.722051
+624              Hidrocarburos                 1.710170
+598                    Porcina                 1.045880
+Jujuy,                  Cadenas_desc  Participación_Interna_%
+713                   Comercio                24.796483
+695               Construcción                12.462444
+721                  Educación                 9.928154
+720                      Salud                 8.738221
+691         Minería metalífera                 7.882890
+722      Servicios financieros                 5.444891
+719     Transporte y logística                 5.303951
+717         Telecomunicaciones                 5.298848
+662                  Azucarera                 4.607344
+718                    Turismo                 2.662628
+712    Servicios empresariales                 2.292460
+694  Automotriz y autopartista                 1.912435
+672                  Legumbres                 1.015322
+Misiones,                  Cadenas_desc  Participación_Interna_%
+947                 Yerba mate                22.710645
+977                   Comercio                21.295193
+962  Forestal, papel y muebles                 9.228225
+985                  Educación                 8.791984
+959               Construcción                 7.788850
+984                      Salud                 4.200556
+983     Transporte y logística                 4.093075
+986      Servicios financieros                 3.001416
+970          Energía eléctrica                 2.975018
+982                    Turismo                 2.626521
+976    Servicios empresariales                 1.451386
+944                 Tabacalera                 1.396691
+981         Telecomunicaciones                 1.311422
+958  Automotriz y autopartista                 1.286041
+Corrientes,                  Cadenas_desc  Participación_Interna_%
+383                   Comercio                32.249829
+365               Construcción                 8.121717
+368  Forestal, papel y muebles                 7.709865
+390                      Salud                 5.210374
+391                  Educación                 5.072075
+353                 Yerba mate                 4.897573
+392      Servicios financieros                 4.843951
+388                    Turismo                 4.722140
+335                     Bovina                 4.473587
+389     Transporte y logística                 3.013673
+387         Telecomunicaciones                 2.439003
+336                   Arrocera                 2.203408
+382    Servicios empresariales                 1.841410
+364  Automotriz y autopartista                 1.600870
+339            Cítricos dulces                 1.047326
+384      Industrias culturales                 1.046474
+La Pampa,                  Cadenas_desc  Participación_Interna_%
+779                   Comercio                23.060423
+756              Hidrocarburos                18.978214
+772          Energía eléctrica                 8.426363
+731                     Bovina                 7.094652
+761               Construcción                 5.311182
+786                      Salud                 4.396451
+787                  Educación                 4.126180
+733                    Maicera                 3.943346
+741                     Sojera                 3.123957
+734                   Triguera                 2.047908
+737                     Láctea                 1.941155
+785     Transporte y logística                 1.802070
+758      Minería no metalífera                 1.793902
+788      Servicios financieros                 1.540974
+760  Automotriz y autopartista                 1.524916
+784                    Turismo                 1.446835
+778    Servicios empresariales                 1.368103
+783         Telecomunicaciones                 1.326634
+751                     Cebada                 1.240199
+Entre Rios,                  Cadenas_desc  Participación_Interna_%
+581                   Comercio                18.718916
+531                    Avícola                14.088801
+589                  Educación                10.185215
+563               Construcción                 5.994425
+588                      Salud                 5.926270
+534                   Arrocera                 5.398329
+543                     Sojera                 4.658493
+590      Servicios financieros                 3.866716
+566  Forestal, papel y muebles                 3.173513
+533                     Bovina                 2.867505
+574          Energía eléctrica                 2.669843
+587     Transporte y logística                 2.379538
+536                   Triguera                 2.183707
+585         Telecomunicaciones                 2.116616
+539                     Láctea                 2.083611
+535                    Maicera                 1.691628
+586                    Turismo                 1.488711
+562  Automotriz y autopartista                 1.214608
+532                    Porcina                 1.105137
+Santiago del estero,                   Cadenas_desc  Participación_Interna_%
+1505                   Comercio                21.297014
+1487               Construcción                13.158296
+1513                  Educación                10.867016
+1467                     Sojera                 7.658771
+1512                      Salud                 5.796184
+1459                    Maicera                 5.745234
+1514      Servicios financieros                 4.467312
+1457                     Bovina                 3.941962
+1460                   Triguera                 3.225752
+1484      Minería no metalífera                 2.696331
+1464                  Legumbres                 2.551987
+1510                    Turismo                 2.411712
+1452             Algodón textil                 2.340637
+1511     Transporte y logística                 2.248870
+1509         Telecomunicaciones                 2.222673
+1486  Automotriz y autopartista                 1.860652
+1463                     Láctea                 1.651528
+1504    Servicios empresariales                 1.518445
+1456                    Porcina                 1.014795
+Chaco,                  Cadenas_desc  Participación_Interna_%
+449                   Comercio                29.194157
+431               Construcción                 9.902484
+457                  Educación                 8.710774
+456                      Salud                 7.122651
+458      Servicios financieros                 5.079723
+448    Servicios empresariales                 4.203974
+401                     Bovina                 3.834011
+411                     Sojera                 3.456502
+430  Automotriz y autopartista                 3.129633
+396             Algodón textil                 2.917396
+433             Quimica básica                 2.793413
+453         Telecomunicaciones                 2.735594
+455     Transporte y logística                 2.468925
+412                    Girasol                 2.365964
+403                    Maicera                 2.043559
+434  Forestal, papel y muebles                 1.381381
+454                    Turismo                 1.364569
+428      Minería no metalífera                 1.022050
+}
+
+
