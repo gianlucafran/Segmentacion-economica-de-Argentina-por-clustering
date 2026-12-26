@@ -1,6 +1,6 @@
 import pandas as pd
 #empleo sin estacionalidad en todo el país durante el tiempo
-empleo_sin_estacionalidad=pd.read_csv(r"C:\Users\Tecnologias\Desktop\Argentina\empleo-registrado-sector-privado-por-actividad-datos-sin-estacionalidad.csv")
+empleo_sin_estacionalidad=pd.read_csv("https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/empleo-registrado-sector-privado-por-actividad-datos-sin-estacionalidad.csv")
 empleo_sin_estacionalidad.columns
 """'indice_tiempo',
        'empleo_registrado_priv_sin_estac_agricultura_ganaderia_pesca',
@@ -18,7 +18,7 @@ empleo_sin_estacionalidad['indice_tiempo']=pd.to_datetime(empleo_sin_estacionali
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 #empleo con estacionalidad en todo el país
-empleo_con_estacionalidad=pd.read_csv(r"C:\Users\Tecnologias\Desktop\Argentina\empleo-registrado-sector-privado-por-actividad-estacionalidad.csv")
+empleo_con_estacionalidad=pd.read_csv("https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/empleo-registrado-sector-privado-por-actividad-estacionalidad.csv")
 """'indice_tiempo',
        'empleo_registrado_priv_sin_estac_agricultura_ganaderia_pesca',
        'empleo_registrado_priv_sin_estac_mineria_petroleo',
@@ -161,9 +161,10 @@ eda_espacial = pd.merge(poblacion_por_provincia_miles, df_coords, on="Provincia"
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #VAB anual por provincia a traves del tiempo
 VAB_anuales = pd.read_excel(
-    r"C:\Users\Tecnologias\Desktop\Argentina\jurisdiccion_52sectores.xlsx",
+    "https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/jurisdiccion_52sectores.xlsx",
     skiprows=4, 
-    skipfooter=3
+    skipfooter=3,
+    engine="openpyxl"
 )
 
 
@@ -186,7 +187,7 @@ VAB_anuales['Provincia'] = VAB_anuales['Provincia'].replace('Ciudad de Buenos Ai
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #VAB de provincias 2018 
-VAB_por_cadena_provincias_2018=pd.read_csv(r"C:\Users\Tecnologias\Desktop\Argentina\vab-por-cadenas-y-provincias-2018.csv",sep=';',encoding='latin1')
+VAB_por_cadena_provincias_2018=pd.read_csv("https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/vab-por-cadenas-y-provincias-2018.csv",sep=';',encoding='latin1')
 VAB_por_cadena_provincias_2018.dtypes
 VAB_por_cadena_provincias_2018['valor']=VAB_por_cadena_provincias_2018['valor'].astype(str)
 
@@ -207,7 +208,7 @@ VAB_por_cadena_provincias_2018['Cadenas_id']=VAB_por_cadena_provincias_2018['Cad
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #VAB de provincias 2018-2021 
-VAB_provincias_2018_2021=pd.read_csv(r"C:\Users\Tecnologias\Desktop\Argentina\vab-por-provincias-2018-2021.csv",sep=';',encoding='latin1')
+VAB_provincias_2018_2021=pd.read_csv("https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/vab-por-provincias-2018-2021.csv",sep=';',encoding='latin1')
 
 print(VAB_provincias_2018_2021.dtypes)
 VAB_provincias_2018_2021['valor'] = VAB_provincias_2018_2021['valor'].astype(str)
@@ -225,14 +226,14 @@ VAB_provincias_2018_2021['valor'] = pd.to_numeric(VAB_provincias_2018_2021['valo
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 #asalariados registrados sector privado sin estacionalidad
-asalariados_sector_privado_sin_estacionalidad=pd.read_csv(r"C:\Users\Tecnologias\Downloads\asalariados-registrados-sector-privado-segun-provincia-datos-sin-estacionalidad.csv")
+asalariados_sector_privado_sin_estacionalidad=pd.read_csv("https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/asalariados-registrados-sector-privado-segun-provincia-datos-sin-estacionalidad.csv")
 asalariados_sector_privado_sin_estacionalidad['indice_tiempo']=pd.to_datetime(asalariados_sector_privado_sin_estacionalidad['indice_tiempo'],format='%Y-%m-%d')
 asalariados_sector_privado_sin_estacionalidad.dtypes
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #asalariados registrados sector privado con estacionalidad
-asalariados_sector_privado_con_estacionalidad=pd.read_csv(r"C:\Users\Tecnologias\Downloads\asalariados-registrados-sector-privado-segun-provincia-datos-con-estacionalidad.csv")
+asalariados_sector_privado_con_estacionalidad=pd.read_csv("https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/asalariados-registrados-sector-privado-segun-provincia-datos-con-estacionalidad.csv")
 asalariados_sector_privado_con_estacionalidad['indice_tiempo']=pd.to_datetime(asalariados_sector_privado_con_estacionalidad['indice_tiempo'],format='%Y-%m-%d')
 asalariados_sector_privado_con_estacionalidad.dtypes
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -240,7 +241,7 @@ asalariados_sector_privado_con_estacionalidad.dtypes
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 indice_salarios = pd.read_csv(
-    r"C:\Users\Tecnologias\Downloads\indice-salarios-periodicidad-mensual-base-octubre-2016.csv",
+    "https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/indice-salarios-periodicidad-mensual-base-octubre-2016.csv",
     skiprows=range(1, 13) 
 )
 indice_salarios.columns
@@ -570,7 +571,7 @@ for año in años:
 
 import geopandas as gpd
 #cambiar color
-mapa_argentina = gpd.read_file(r"C:/Users/Tecnologias/Downloads/ar.json")
+mapa_argentina = gpd.read_file("https://github.com/gianlucafran/Segmentacion-economica-de-Argentina-por-clustering/raw/refs/heads/datas/ar.json")
 
 mapa_argentina['name_norm'] = mapa_argentina['name'].str.lower().str.strip()
 eda_espacial['prov_norm'] = eda_espacial['Provincia'].str.lower().str.strip()
@@ -1214,7 +1215,7 @@ for provincia in provincias_VAB:
     ax1.plot(fechas_eje, tendencia, 
              label='Tendencia de Largo Plazo (HP)', color='blue', linewidth=2.5)
     
-    ax1.set_title(f'Análisis de Tendencia del VAB: {provincia}\n(Filtro Hodrick-Prescott $\lambda=6.25$)', fontsize=14)
+    ax1.set_title(f'Análisis de Tendencia del VAB: {provincia}\n(Filtro Hodrick-Prescott $\\lambda=6.25$)', fontsize=14)
     ax1.set_ylabel('Miles de $pesos del 2004 (VAB)')
     ax1.legend()
     ax1.grid(True, alpha=0.3)
@@ -1822,4 +1823,3 @@ plt.tight_layout()
 
 # Mostrar el gráfico
 plt.show()
-
